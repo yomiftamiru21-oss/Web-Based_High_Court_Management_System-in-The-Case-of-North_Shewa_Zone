@@ -1,0 +1,2 @@
+# Web-Based_High_Court_Management_System-in-The-Case-of-North_Shewa_Zone
+This project develops a web-based Court Management System for the North Shewa Zone High Court to replace inefficient manual processes. The system improves service delivery by enabling online advocate search and case registration. Designed using a two-tier architecture and UML models, it enhances efficiency, accuracy, and resource management.
